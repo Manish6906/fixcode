@@ -9,6 +9,7 @@ import Developers from '../Components/Homepage/Developers'
 import Explore from '../Components/Homepage/Explore'
 import ConceptToCreation from '../Components/Homepage/ConceptToCreation'
 import SkillAndMordenPage from './SkillAndMordenPage'
+import GradientBorderButton from '../Components/Homepage/GradientBorderButton'
 
 
 function HomePage() {
@@ -17,6 +18,7 @@ function HomePage() {
    <div className='lato-regular'>
    <Modern_Scalable />  
     <SkillAndMordenPage />
+    {/* <GradientBorderButton /> */}
 <Web_Project />
 <Recent__Work />
 <ViewAll />

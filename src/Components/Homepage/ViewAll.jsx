@@ -36,7 +36,7 @@ function ViewAll() {
 
     <div className="text-[#FFFFFF] text-[14px] md:text-[16px] flex justify-center py-2 lg:py-0">
   
-  <div className="flex gap-3 justify-center items-center group cursor-pointer">
+ <button className="flex gap-3 justify-center items-center group cursor-pointer">
     
     <h1 className="transition-all duration-300 group-hover:bg-[linear-gradient(to_right,#8F74BF_0%,#B57FA5_40%,#D76D77_99%,#FFAF7B_100%)] group-hover:bg-clip-text group-hover:text-transparent ">
       View all Projects
@@ -50,7 +50,7 @@ function ViewAll() {
       transition={{ duration: 0.3 }}
     />
 
-  </div>
+  </button>
 </div>
    </div>
    </>

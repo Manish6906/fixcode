@@ -125,6 +125,7 @@ function Tool() {
 
       images.forEach((src) => {
         const img = document.createElement("img");
+        img.loading = "lazy";
         img.src       = src;
         img.className = "physics-img";
         img.draggable = false;
@@ -280,7 +281,12 @@ function Tool() {
 
     createWorld();
 
-    const resizeObserver = new ResizeObserver(createWorld);
+   let timeout;
+
+const resizeObserver = new ResizeObserver(() => {
+ clearTimeout(timeout);
+ timeout = setTimeout(createWorld, 300);
+});
     resizeObserver.observe(containerEl);
 
     return () => {

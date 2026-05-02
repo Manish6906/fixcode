@@ -152,6 +152,14 @@ img.toolWeTrust {
   width: 100px !important;
 }
 
+/* Improve animation smoothness by promoting animated elements to their own layer */
+.motion-layer {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+}
+
 .image_background {
   border-radius: 15px;
   background-image: url("./assets//Images//Background.png");

@@ -5,6 +5,8 @@ import Footer from './Components/Footer/Footer.jsx'
 import SkillsSlick from './Components/Homepage/SkillsSlick.jsx'
 import Navbar from "./Components/Navbar/Navbar.jsx"
 import HomePage from './Pages/HomePage.jsx'
+// import HomePage from './Pages/HomePage.jsx'
+import GradientBorderButton from './Components/Homepage/GradientBorderButton.jsx'
 function App() {
 
 
@@ -14,6 +16,7 @@ function App() {
 
       <Navbar />
       <Routes>
+        <Route path="/a" element={<GradientBorderButton />} />
         <Route path="/" element={<HomePage />} />
         {/* <Route path="/about" element={<About />} />
         <Route path="/work" element={<Work />} />
